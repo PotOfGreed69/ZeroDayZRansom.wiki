@@ -1,6 +1,21 @@
 # **Einleitung**
 Unser Projekt dient dazu, eine bestimmte Datei zu verschlüsseln und zu entschlüsseln. Dabei wird jedes Zeichen durch Zahlen ersetzt und anschließend in einer Datei gespeichert, damit man die Zeichen später wieder entschlüsseln kann. Dies ermöglicht eine einfache und effektive Methode zur sicheren Speicherung und Wiederherstellung von Daten.
 
+# **Installation**
+
+```
+git clone https://github.com/PotOfGreed69/ZeroDayZRansom.git
+```
+
+Dann entweder lokal komplieren, oder aber wenn kein Compiler vorhanden ist, auf 
+
+```
+https://github.com/PotOfGreed69/ZeroDayZRansomFor
+```
+
+die .exe runterladen.   
+
+
 # **Anleitung zur Nutzung**
 
 ## **1. Voraussetzungen**
